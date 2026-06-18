@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management</title>
+</head>
+<body>
+<h1>Student Management</h1>
+<hr>
+<h2>Find name student</h2>
+<input type="text" id="findName" placeholder="Enter student name">
+<button onclick="FindStudent()">Find</button>
+<hr>
+<h2>Add and Update Student</h2>
+<input type="text" id="studentName" placeholder="Enter Student Name">
+<div id="button">
+    <button onclick="addStudent()">Submit</button>
+</div>
+
+<hr>
+<h2>Student Table</h2>
+<button onclick="sortAZ()">A-Z</button>
+<table border="1">
+    <tr>
+        <th>Student ID</th>
+        <th>Student Name</th>
+        <th colspan="2">Action</th>
+    </tr>
+    <tbody id="studentTable">
+
+    </tbody>
+</table>
+<script src="index.js"></script>
+</body>
+</html>
